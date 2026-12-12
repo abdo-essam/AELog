@@ -20,7 +20,7 @@ kotlinx-benchmark = "0.4.19"
 runtime = "1.11.3"
 
 [libraries]
-androidx-sqlite = { module = "androidx.sqlite:sqlite", version = "2.6.2" }
+androidx-sqlite = { module = "androidx.sqlite:sqlite", version = "2.7.1" }
 kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
 kotlinx-atomicfu = { module = "org.jetbrains.kotlinx:atomicfu", version.ref = "atomicfu" }
 ktor-client-cio = { module = "io.ktor:ktor-client-cio", version.ref = "ktor" }
